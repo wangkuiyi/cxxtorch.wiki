@@ -1,4 +1,12 @@
-With the great help from https://github.com/ljk53/, tech lead of PyTorch, I learned basics about PyTorch's C/C++ core, namely, `ATen` and `csrc`.  Here follows the same PyTorch program in four languages: C++, Go, Go+, and Python, where the C++ and Python versions are runnable, see https://github.com/wangkuiyi/cxxtorch for details.
+Here is a typical PyTorch program in four different languages:
+
+- The Python version comes from the [official tutorial](https://pytorch.org/tutorials/beginner/pytorch_with_examples.html#pytorch-optim).  You can 
+- The C++ version calls ATen, the tensor computation library behind PyTorch, and Torch `csrc` C++ library. Thanks to [Jia-Kai Liu](https://github.com/ljk53), a tech lead of PyTorch, for teaching me everything about the C/C++ core of PyTorch.
+- The Go version calls imaginary Go binding of ATen and `csrc`.
+- The Go+ version is also imaginary.
+
+The full source code of the C++ and Python versions are in https://github.com/wangkuiyi/cxxtorch, which includes instructions to run them.
+
 
 <table>
 <tr valign="top"><td>C++</td><td> Go </td></tr>
@@ -174,3 +182,8 @@ for t in range(500):
 
 </td></tr>
 </table>
+
+From the above four programs, we can see
+
+1. The Go binding could be as effective as the C/C++ API, in terms of the number of lines of source code.
+1. If we want the Go+ version as short/concise as the Python version, the primary requirement to the Go+ transpiler is to support named function parameters.  For example, `x := torch.RandN(N, Din, requires_grad=False)`.
