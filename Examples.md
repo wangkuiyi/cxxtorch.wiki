@@ -1,12 +1,9 @@
 Here is a typical PyTorch program in four different languages:
 
-- The Python version comes from the [official tutorial](https://pytorch.org/tutorials/beginner/pytorch_with_examples.html#pytorch-optim).  You can 
-- The C++ version calls ATen, the tensor computation library behind PyTorch, and Torch `csrc` C++ library. Thanks to [Jia-Kai Liu](https://github.com/ljk53), a tech lead of PyTorch, for teaching me everything about the C/C++ core of PyTorch.
+- The Python version comes from the [official tutorial](https://pytorch.org/tutorials/beginner/pytorch_with_examples.html#pytorch-optim).
+- The C++ version calls the ATen C library and Torch's `csrc` C++ library. Thanks to [Jia-Kai Liu](https://github.com/ljk53), a tech lead of PyTorch, for teaching me everything about the C/C++ core of PyTorch.  Please follow instructions in https://github.com/wangkuiyi/cxxtorch to run this program.
 - The Go version calls imaginary Go binding of ATen and `csrc`.
 - The Go+ version is also imaginary.
-
-The full source code of the C++ and Python versions are in https://github.com/wangkuiyi/cxxtorch, which includes instructions to run them.
-
 
 <table>
 <tr valign="top"><td>C++</td><td> Go </td></tr>
