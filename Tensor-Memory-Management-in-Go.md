@@ -2,8 +2,6 @@ Go doesn't provide type destructor, so there is no way to decrease the reference
 
 Therefore, I am trying to figure out the memory management in Go using math properties of deep learning.
 
-## Two Types Of Tensors
-
 There are basically two types of tensors in a deep learning program.
 
 1. Intermediate results, including the input data tensor.
